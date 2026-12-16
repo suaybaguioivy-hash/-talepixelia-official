@@ -21,8 +21,8 @@ section{padding:70px 22px}.inner{max-width:1180px;margin:auto}.paper{background:
 .feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:23px;border:1px solid #d6bd8c;border-radius:15px;background:#fffaf1}.feature h3{margin:0 0 8px;font-size:1.2rem;font-weight:400;color:#142a56}.feature p{font: .88rem/1.7 Arial,sans-serif;color:#58617a;margin:0}
 .river-panel{display:grid;grid-template-columns:1.05fr .95fr;gap:28px;align-items:center}.river-art{min-height:300px;border-radius:18px;overflow:hidden;border:1px solid #d9bf8a;background:linear-gradient(180deg,#b8d5e3 0 36%,#739b87 37% 58%,#4e8290 59% 78%,#315d70 79%);position:relative}.river-art:before{content:"";position:absolute;left:-8%;right:-8%;height:50%;bottom:0;background:linear-gradient(170deg,#9dc3ca,#4f8191);clip-path:polygon(0 15%,25% 0,48% 22%,72% 5%,100% 18%,100% 100%,0 100%)}.river-art:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,transparent 0 10%,#fff3 10.2% 10.5%,transparent 10.7% 100%)}.river-copy h2{font-size:2.3rem;font-weight:400;color:var(--navy);margin:0 0 12px}.river-copy p{font: .94rem/1.8 Arial,sans-serif;color:#58617a}
 footer{text-align:center;padding:32px 18px;background:#061337;border-top:1px solid #e8bd6255;color:#d6dced;font: .8rem/1.8 Arial,sans-serif}footer a{color:#f4d58d}
-@media(max-width:850px){nav{align-items:flex-start;flex-direction:column}.districts{grid-template-columns:repeat(2,minmax(0,1fr))}.river-panel{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr 1fr}}
-@media(max-width:560px){.links{gap:12px 15px}.hero{min-height:540px;padding:48px 15px}.hero-copy{padding:22px 16px}.districts,.feature-grid{grid-template-columns:1fr}.district{min-height:205px}section{padding:54px 16px}}
+@media(max-width:850px){nav{align-items:center;flex-direction:row;flex-wrap:wrap}.districts{grid-template-columns:repeat(2,minmax(0,1fr))}.river-panel{grid-template-columns:1fr}.feature-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){nav{padding:10px 16px;gap:8px}.brand{font-size:1.08rem}.crest{width:38px;height:42px}.links{width:100%;flex-wrap:nowrap;overflow-x:auto;white-space:nowrap;gap:18px;padding:6px 0 8px;scrollbar-width:none}.links::-webkit-scrollbar{display:none}.nav-cta{display:none}.hero{min-height:540px;padding:48px 15px}.hero-copy{padding:22px 16px}.districts,.feature-grid{grid-template-columns:1fr}.district{min-height:205px}section{padding:54px 16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -35,7 +35,7 @@ footer{text-align:center;padding:32px 18px;background:#061337;border-top:1px sol
 <main>
 <section class="hero" id="home">
 <svg class="hero-art" viewBox="0 0 1600 700" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustrated English university town at golden hour, with cherry blossoms and historic university buildings">
-<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#78b6e8"/><stop offset=".55" stop-color="#f6c6a3"/><stop offset="1" stop-color="#f6e1c1"/></linearGradient><linearGradient id="river" x2="0" y2="1"><stop stop-color="#8fc4d1"/><stop offset="1" stop-color="#386d85"/></linearGradient><linearGradient id="hill" x2="0" y2="1"><stop stop-color="#789b78"/><stop offset="1" stop-color="#395f54"/></linearGradient></defs>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop stop-color="#78b6e8"/><stop offset=".55" stop-color="#f6c6a3"/><stop offset="1" stop-color="#f6e1c1"/></linearGradient><linearGradient id="park" x2="0" y2="1"><stop stop-color="#86a779"/><stop offset="1" stop-color="#3e654e"/></linearGradient><linearGradient id="hill" x2="0" y2="1"><stop stop-color="#789b78"/><stop offset="1" stop-color="#395f54"/></linearGradient></defs>
 <rect width="1600" height="700" fill="url(#sky)"/><circle cx="1250" cy="135" r="82" fill="#fff4c8" opacity=".8"/>
 <path d="M0 420Q180 300 350 400T700 390T1100 365T1600 390V700H0Z" fill="url(#hill)"/>
 <g fill="#8e6c61"><path d="M0 480V345h95v135zM75 480V290h130v190zM180 480V365h100v115zM260 480V330h145v150zM390 480V370h120v110zM500 480V310h150v170zM650 480V355h130v125zM790 480V300h145v180zM930 480V360h115v120zM1050 480V315h140v165zM1190 480V355h115v125zM1310 480V300h145v180zM1450 480V350h150v130z"/></g>
@@ -44,14 +44,14 @@ footer{text-align:center;padding:32px 18px;background:#061337;border-top:1px sol
 <g fill="#b17c50"><path d="M620 470V240h85v230zM605 245l58-80 58 80zM645 165h28v-48h28v48zM650 280h18v35h-18zM680 280h18v35h-18z"/></g>
 <g fill="#e8d7b7"><path d="M250 475V230h25v245zM230 260h65l-32-65zM270 475V260h24v215zM1180 475V250h24v225zM1160 280h65l-32-65z"/></g>
 <path d="M0 520Q250 485 500 525T1000 520T1600 505V700H0Z" fill="#456b58"/>
-<path d="M0 590Q260 555 480 590T930 580T1300 575T1600 590V700H0Z" fill="url(#river)"/>
-<path d="M0 615Q240 580 490 618T950 610T1300 602T1600 620" fill="none" stroke="#d7eef0" stroke-width="5" opacity=".65"/>
+<path d="M0 590Q260 555 480 590T930 580T1300 575T1600 590V700H0Z" fill="url(#park)"/>
+<path d="M0 640Q240 600 490 642T950 630T1300 625T1600 640" fill="none" stroke="#d8d8a2" stroke-width="8" opacity=".55"/>
 <g fill="#e9d6b7"><path d="M1180 510v-88h110v88zM1170 430l65-45 65 45zM1320 525v-110h120v110zM1310 420l70-48 70 48zM1470 520v-82h100v82zM1460 440l60-42 60 42z"/></g>
 <g fill="#b56c83" opacity=".95"><circle cx="55" cy="105" r="68"/><circle cx="135" cy="65" r="55"/><circle cx="220" cy="118" r="61"/><circle cx="1500" cy="90" r="54"/><circle cx="1560" cy="150" r="64"/></g><g fill="#f6d6d9"><circle cx="55" cy="105" r="19"/><circle cx="135" cy="65" r="16"/><circle cx="220" cy="118" r="17"/><circle cx="1500" cy="90" r="15"/><circle cx="1560" cy="150" r="18"/></g>
 </svg>
 <div class="hero-copy"><div class="eyebrow">A fictional English university city</div><h1>ALDERWICK</h1><p class="tagline">Where Ordinary Days Become Extraordinary Stories.</p><p>Discover a town of historic streets, university life, welcoming neighbourhoods, gardens and stories waiting around every corner.</p><div class="actions"><a class="button" href="#districts">Explore Alderwick</a><a class="button secondary" href="young-adult.html">Read the Stories</a></div></div>
 </section>
-<section class="paper" id="districts"><div class="inner"><div class="section-head"><div class="eyebrow">Nine places · One town</div><h2>Discover Alderwick’s Nine Districts</h2><p>Each district has its own character, from the university quarter and historic centre to green spaces, neighbourhoods and the riverfront.</p></div>
+<section class="paper" id="districts"><div class="inner"><div class="section-head"><div class="eyebrow">Nine places · One town</div><h2>Discover Alderwick’s Nine Districts</h2><p>Each district has its own character, from the university quarter and historic centre to green spaces and welcoming residential neighbourhoods.</p></div>
 <div class="districts">
 <article class="district"><div class="scene"></div><div class="content"><div class="symbol">✦</div><h3>University Quarter</h3><p>Campus life, university buildings and the University Library.</p></div><a href="university-quarter.html" aria-label="Explore University Quarter"></a></article>
 <article class="district"><div class="scene"></div><div class="content"><div class="symbol">⌂</div><h3>Old Alderwick</h3><p>Historic streets and the Market Street area.</p></div><a href="old-alderwick.html" aria-label="Explore Old Alderwick"></a></article>
