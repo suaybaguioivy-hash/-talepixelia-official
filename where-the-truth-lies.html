@@ -35,8 +35,19 @@ nav{text-align:center} nav a{color:#e8c66a;margin:0 8px}
 
 <style id="novel-reader-style">
 :root{--novel-paper:#fffdf7;--novel-ink:#29251f;--novel-muted:#766f63;--novel-bg:#0f1626;--novel-size:19px;--novel-line:1.9}
-body{scroll-behavior:smooth}
-.readerbar{position:sticky;top:0;z-index:20;background:#101a2bf2;backdrop-filter:blur(12px);border:1px solid #c9b89655;border-radius:14px;padding:10px;margin:16px 0;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;font:14px Arial,sans-serif}
+body{scroll-behavior:smooth}body.reader-focus{background:var(--novel-paper);color:var(--novel-ink)}
+.readerbar{position:fixed;top:12px;left:50%;transform:translateX(-50%);z-index:30;background:#101a2bf2;backdrop-filter:blur(12px);border:1px solid #c9b89655;border-radius:14px;padding:10px;margin:0;display:none;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;font:14px Arial,sans-serif;width:min(96vw,760px);box-shadow:0 12px 35px #0005}
+body.reader-controls-visible .readerbar{display:flex}
+.reader-tools-toggle{position:fixed;right:16px;bottom:18px;z-index:40;border:1px solid #c9b89699;border-radius:999px;background:#202d42;color:#f5f1e8;padding:12px 16px;font:700 14px Arial,sans-serif;box-shadow:0 6px 22px #0005;cursor:pointer}
+.reader-tools-toggle:focus-visible{outline:3px solid #e8c66a;outline-offset:3px}
+body.reader-focus .wrap{max-width:none;padding:0 0 30px}
+body.reader-focus .top,body.reader-focus h1,body.reader-focus .sub,body.reader-focus .cover,body.reader-focus .card,body.reader-focus nav,body.reader-focus .novel-intro,body.reader-focus .footer,body.reader-focus .author{display:none!important}
+body.reader-focus .chapter{max-width:820px;min-height:100vh;margin:0 auto;border-radius:0;padding:clamp(28px,5vw,64px);box-shadow:none}
+body.reader-focus .novel-progress,body.reader-focus .reader-note{display:none!important}
+body.reader-focus.reader-controls-visible .novel-progress{display:block!important;margin:72px auto 12px}
+body.reader-focus.reader-controls-visible .reader-note{display:block!important;margin:6px auto 12px}
+body.reader-focus.reader-controls-visible .chapter{min-height:calc(100vh - 100px)}
+@media(max-width:600px){body.reader-focus .chapter{width:100%;max-width:none;min-height:100svh;padding:30px 24px 90px;margin:0;border-radius:0;font-size:var(--novel-size);line-height:1.9}body.reader-focus.reader-controls-visible .chapter{min-height:calc(100svh - 110px)}.readerbar{top:10px;border-radius:14px;padding:9px 7px;gap:5px;width:calc(100vw - 20px)}.readerbar button,.readerbar select{padding:9px 8px;font-size:12px}.reader-tools-toggle{right:14px;bottom:14px}}
 .readerbar button,.readerbar select{background:#202d42;color:#f5f1e8;border:1px solid #c9b89688;border-radius:9px;padding:9px 11px;font:inherit}
 .readerbar button{cursor:pointer}.readerbar button:disabled{opacity:.35;cursor:default}
 .readerbar .progress{color:#e8c66a;min-width:96px;text-align:center;font-weight:bold}
@@ -54,6 +65,7 @@ body.reader-night{--novel-paper:#202633;--novel-ink:#e9e5dc;--novel-muted:#bcb6a
 @media(max-width:600px){.readerbar{top:0;border-radius:0;margin:10px -8px;padding:8px 5px;gap:5px}.readerbar button,.readerbar select{padding:9px 8px;font-size:12px}.chapter{border-radius:8px;padding:24px 21px;line-height:1.85}.chapter h2{font-size:1.45em}}
 @media print{.readerbar,.novel-progress,.reader-note,.btns,header,.top,.footer{display:none!important}.chapter{display:block!important;box-shadow:none;break-after:page;max-width:none}}
 </style>
+<button class="reader-tools-toggle" id="readerToolsToggle" type="button" aria-controls="novelReaderBar" aria-expanded="false" aria-label="Show reading controls">Aa · Settings</button>
 <div class="readerbar" id="novelReaderBar" aria-label="Novel reading controls">
 <button id="novelPrev" type="button" aria-label="Previous chapter">← Previous</button>
 <select id="novelChapterSelect" aria-label="Choose chapter"></select>
@@ -80,6 +92,9 @@ What information was used to check it?</p><p>The questions were not accusations.
 </div>
 <script id="novel-reader-script">
 (()=>{
+ document.body.classList.add('reader-focus');
+ const toggle=document.getElementById('readerToolsToggle');
+ toggle.addEventListener('click',()=>{const open=document.body.classList.toggle('reader-controls-visible');toggle.setAttribute('aria-expanded',String(open));toggle.textContent=open?'× Hide controls':'Aa · Settings'});
  const chapters=[...document.querySelectorAll('.chapter')];
  if(!chapters.length)return;
  const select=document.getElementById('novelChapterSelect'),prev=document.getElementById('novelPrev'),next=document.getElementById('novelNext'),progress=document.getElementById('novelProgressText'),bar=document.getElementById('novelProgressBar');
