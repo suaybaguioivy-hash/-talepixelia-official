@@ -1,0 +1,19 @@
+/* Shared compact navigation for TalePixelia Studio pages */
+header nav.tp-nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:14px}
+header nav.tp-nav .tp-nav-links{display:flex;align-items:center;flex-wrap:wrap;gap:14px}
+.tp-menu-toggle{display:none;place-items:center;width:44px;height:44px;border:1px solid #e8c47b88;border-radius:50%;background:#ffffff0a;color:#ffe6ad;font-size:1.35rem;cursor:pointer}
+header nav.tp-nav a:focus-visible,.tp-menu-toggle:focus-visible{outline:2px solid #ffe6ad;outline-offset:4px}
+@media(max-width:720px){
+ header nav.tp-nav{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0}
+ .tp-menu-toggle{display:grid}
+ header nav.tp-nav .tp-nav-links{display:none;grid-column:1/-1;width:100%;padding:13px 0 4px;margin-top:12px;border-top:1px solid #e8c47b55;flex-direction:column;align-items:stretch;gap:0}
+ header nav.tp-nav .tp-nav-links.is-open{display:flex}
+ header nav.tp-nav .tp-nav-links a{display:block;padding:12px 5px;border-bottom:1px solid #ffffff12}
+ header nav.tp-nav>.nav-cta{display:none}
+}
+@media(prefers-reduced-motion:reduce){.tp-menu-toggle{transition:none}}
+
+a.brand{display:flex;align-items:center;gap:10px}
+.brand-emblem{display:block;width:46px;height:46px;flex:0 0 46px;object-fit:contain;border-radius:50%;background:#fff;box-shadow:0 3px 16px #0004}
+a.brand>span{display:block}
+@media(max-width:720px){.brand-emblem{width:40px;height:40px;flex-basis:40px}}

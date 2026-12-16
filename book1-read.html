@@ -26,7 +26,20 @@ canvas{display:block;max-width:100%;height:auto;background:#fff}
 #pageNumber{font: .9rem Arial,sans-serif;color:#fff0cd;min-width:88px;text-align:center}
 .hint{text-align:center;color:#cdbbdc;font: .78rem/1.5 Arial,sans-serif;margin:12px 2px 0}
 footer{text-align:center;color:#cdbbdc;padding:18px;font:.78rem Arial,sans-serif}
-@media(max-width:560px){header{align-items:flex-start}main{padding:16px 9px 28px}.reader{padding:8px;border-radius:12px}.page-shell{min-height:220px}.controls{gap:7px}.controls .btn{min-width:0;flex:1;padding:11px 8px}}\n/* Distraction-free reading mode */\nbody.reader-focus{overflow-x:hidden;background:#100b22}\nbody.reader-focus header,body.reader-focus .kicker,body.reader-focus h1,body.reader-focus .intro,body.reader-focus footer,body.reader-focus .hint{display:none!important}\nbody.reader-focus main{width:100%;max-width:none;margin:0;padding:0}\nbody.reader-focus .reader{min-height:100svh;border:0;border-radius:0;padding:0;background:transparent;box-shadow:none;display:flex;flex-direction:column;justify-content:center}\nbody.reader-focus .page-shell{min-height:100svh;border-radius:0;background:#100b22;overflow:auto}\nbody.reader-focus canvas{max-width:100vw;max-height:100svh;object-fit:contain}\nbody.reader-focus .status{display:none}\n.reader-tools-toggle{position:fixed;right:16px;bottom:16px;z-index:50;border:1px solid #e8c47b99;border-radius:999px;background:#261b37ee;color:#ffe6ad;padding:12px 16px;font:700 14px Arial,sans-serif;box-shadow:0 6px 22px #0007;cursor:pointer}\n.readerbar{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);z-index:45;display:none;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;width:min(96vw,760px);padding:10px;background:#17102fee;border:1px solid #e8c47b77;border-radius:16px;box-shadow:0 12px 35px #0008}\nbody.reader-controls-visible .readerbar{display:flex}\nbody.reader-controls-visible .status{display:flex;position:fixed;top:12px;left:12px;right:12px;z-index:45;padding:9px 12px;border-radius:10px;background:#17102fdd}\n@media(max-width:560px){.readerbar{bottom:76px;gap:5px;padding:8px}.readerbar .btn{flex:1;min-width:0;padding:10px 8px;font-size:.74rem}.reader-tools-toggle{right:12px;bottom:12px}}
+@media(max-width:560px){header{align-items:flex-start}main{padding:16px 9px 28px}.reader{padding:8px;border-radius:12px}.page-shell{min-height:220px}.controls{gap:7px}.controls .btn{min-width:0;flex:1;padding:11px 8px}}
+/* Distraction-free reading mode */
+body.reader-focus{overflow-x:hidden;background:#100b22}
+body.reader-focus header,body.reader-focus .kicker,body.reader-focus h1,body.reader-focus .intro,body.reader-focus footer,body.reader-focus .hint{display:none!important}
+body.reader-focus main{width:100%;max-width:none;margin:0;padding:0}
+body.reader-focus .reader{min-height:100svh;border:0;border-radius:0;padding:0;background:transparent;box-shadow:none;display:flex;flex-direction:column;justify-content:center}
+body.reader-focus .page-shell{min-height:100svh;border-radius:0;background:#100b22;overflow:auto}
+body.reader-focus canvas{max-width:100vw;max-height:100svh;object-fit:contain}
+body.reader-focus .status{display:none}
+.reader-tools-toggle{position:fixed;right:16px;bottom:16px;z-index:50;border:1px solid #e8c47b99;border-radius:999px;background:#261b37ee;color:#ffe6ad;padding:12px 16px;font:700 14px Arial,sans-serif;box-shadow:0 6px 22px #0007;cursor:pointer}
+.readerbar{position:fixed;left:50%;bottom:76px;transform:translateX(-50%);z-index:45;display:none;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;width:min(96vw,760px);padding:10px;background:#17102fee;border:1px solid #e8c47b77;border-radius:16px;box-shadow:0 12px 35px #0008}
+body.reader-controls-visible .readerbar{display:flex}
+body.reader-controls-visible .status{display:flex;position:fixed;top:12px;left:12px;right:12px;z-index:45;padding:9px 12px;border-radius:10px;background:#17102fdd}
+@media(max-width:560px){.readerbar{bottom:76px;gap:5px;padding:8px}.readerbar .btn{flex:1;min-width:0;padding:10px 8px;font-size:.74rem}.reader-tools-toggle{right:12px;bottom:12px}}
 </style>
 </head>
 <body>
@@ -41,7 +54,8 @@ footer{text-align:center;color:#cdbbdc;padding:18px;font:.78rem Arial,sans-serif
 <div class="kicker">TalePixelia Picture Book Collection · Book 1 · Ages 5+</div>
 <h1>The Little Star That Lost Its Way</h1>
 <p class="intro">The book opens at its cover. Turn through the pages below to read the story in order.</p>
-<button class="reader-tools-toggle" id="readerToolsToggle" type="button" aria-controls="readerControls" aria-expanded="false">Aa · Settings</button>\n<section class="reader" aria-label="Book reader">
+<button class="reader-tools-toggle" id="readerToolsToggle" type="button" aria-controls="readerControls" aria-expanded="false">Aa · Settings</button>
+<section class="reader" aria-label="Book reader">
 <div class="status"><span id="loadStatus" role="status">Opening your book…</span><span id="pageNumber">Page — of —</span></div>
 <div class="page-shell" id="pageShell"><div class="loading">Loading the book pages…</div></div>
 <div class="controls readerbar" id="readerControls">
@@ -58,6 +72,7 @@ footer{text-align:center;color:#cdbbdc;padding:18px;font:.78rem Arial,sans-serif
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>
 (function(){
+ document.body.classList.add("reader-focus");
  const pdfUrl="TalePixelia-Book1-The-Little-Star-That-Lost-Its-Way-COMPLETE-V2.pdf";
  const shell=document.getElementById("pageShell"),status=document.getElementById("loadStatus"),number=document.getElementById("pageNumber");
  const prev=document.getElementById("previousPage"),next=document.getElementById("nextPage"),first=document.getElementById("firstPage"),last=document.getElementById("lastPage");
@@ -79,7 +94,12 @@ footer{text-align:center;color:#cdbbdc;padding:18px;font:.78rem Arial,sans-serif
  }
  function go(n){if(pdf)renderPage(Math.max(1,Math.min(pdf.numPages,n)));}
  prev.addEventListener("click",()=>go(page-1));next.addEventListener("click",()=>go(page+1));first.addEventListener("click",()=>go(1));last.addEventListener("click",()=>go(pdf.numPages));
- document.getElementById("fullScreen").addEventListener("click",async()=>{try{if(!document.fullscreenElement)await document.querySelector(".reader").requestFullscreen();else await document.exitFullscreen();}catch(e){status.textContent="Full screen is not available in this browser."; }});\n const toolsToggle=document.getElementById("readerToolsToggle");\n toolsToggle.addEventListener("click",()=>{const open=document.body.classList.toggle("reader-controls-visible");toolsToggle.setAttribute("aria-expanded",String(open));toolsToggle.textContent=open?"× Hide controls":"Aa · Settings";});\n window.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(page+1);if(e.key==="ArrowLeft")go(page-1);});\n let touchStartX=0; shell.addEventListener("touchstart",e=>{touchStartX=e.changedTouches[0].screenX;},{passive:true});\n shell.addEventListener("touchend",e=>{const delta=e.changedTouches[0].screenX-touchStartX;if(Math.abs(delta)>65)go(page+(delta<0?1:-1));},{passive:true});
+ document.getElementById("fullScreen").addEventListener("click",async()=>{try{if(!document.fullscreenElement)await document.querySelector(".reader").requestFullscreen();else await document.exitFullscreen();}catch(e){status.textContent="Full screen is not available in this browser."; }});
+ const toolsToggle=document.getElementById("readerToolsToggle");
+ toolsToggle.addEventListener("click",()=>{const open=document.body.classList.toggle("reader-controls-visible");toolsToggle.setAttribute("aria-expanded",String(open));toolsToggle.textContent=open?"× Hide controls":"Aa · Settings";});
+ window.addEventListener("keydown",e=>{if(e.key==="ArrowRight")go(page+1);if(e.key==="ArrowLeft")go(page-1);});
+ let touchStartX=0; shell.addEventListener("touchstart",e=>{touchStartX=e.changedTouches[0].screenX;},{passive:true});
+ shell.addEventListener("touchend",e=>{const delta=e.changedTouches[0].screenX-touchStartX;if(Math.abs(delta)>65)go(page+(delta<0?1:-1));},{passive:true});
  window.addEventListener("resize",()=>{if(pdf&&!rendering)renderPage(page);});
  pdfjsLib.getDocument({url:pdfUrl}).promise.then(doc=>{pdf=doc;status.textContent="Book ready";controls();renderPage(1);}).catch(err=>{status.textContent="The book could not be loaded";shell.innerHTML='<div class="loading">We could not open the PDF right now. Please try Download PDF.</div>';console.error(err);});
 })();
