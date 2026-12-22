@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-23",
+  "note": "Editorial release tracking only. Platform listing does not establish Singapore availability or TalePixelia+ streaming rights.",
+  "items": [
+    {
+      "id": "c-eight-tailed",
+      "title": "八尾",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "desc": "A fantasy romance about a spirit cat whose love turns to resentment after the God of War falls in battle. Streaming date reported by OTTASIA.",
+      "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
+      "label": "Premiered · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "Mango TV",
+      "schedule": "Streaming release reported for 23 December 2026; episode cadence not confirmed here.",
+      "territory": "Mainland China platform listing; Singapore availability unverified.",
+      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
+      "sourceName": "OTTASIA",
+      "verification": "secondary-source-confirmed"
+    },
+    {
+      "id": "c-decade-devotion",
+      "title": "Decade of Devotion",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Romance",
+        "Drama"
+      ],
+      "desc": "A relationship drama listed for a 24 December streaming release. Synopsis and episode schedule should be checked against the platform listing.",
+      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 24 Dec",
+      "releaseDate": "2026-12-24",
+      "platform": "GagaOOLala",
+      "schedule": "Streaming release reported for 24 December 2026; episode cadence not confirmed here.",
+      "territory": "Platform listing reported; Singapore availability unverified.",
+      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
+      "sourceName": "OTTASIA",
+      "verification": "secondary-source-confirmed"
+    },
+    {
+      "id": "c-ones-way-home",
+      "title": "One’s Way Home",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Drama",
+        "Romance"
+      ],
+      "desc": "A drama about an ex-con seeking to reconnect after release. Listed for a 24 December streaming release.",
+      "img": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 24 Dec",
+      "releaseDate": "2026-12-24",
+      "platform": "GagaOOLala",
+      "schedule": "Streaming release reported for 24 December 2026; episode cadence not confirmed here.",
+      "territory": "Platform listing reported; Singapore availability unverified.",
+      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
+      "sourceName": "OTTASIA",
+      "verification": "secondary-source-confirmed"
+    },
+    {
+      "id": "c-us-in-wonderland",
+      "title": "Us in Wonderland",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "desc": "A speculative fantasy series about super-powered evolvers travelling through different dimensions. Listed for a 24 December streaming release.",
+      "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 24 Dec",
+      "releaseDate": "2026-12-24",
+      "platform": "Tencent Video",
+      "schedule": "Streaming release reported for 24 December 2026; episode cadence not confirmed here.",
+      "territory": "Platform listing reported; Singapore availability unverified.",
+      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
+      "sourceName": "OTTASIA",
+      "verification": "secondary-source-confirmed"
+    },
+    {
+      "id": "c-absolute-resonance",
+      "title": "Absolute Resonance",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Fantasy",
+        "Adventure"
+      ],
+      "desc": "A Chinese series listed for a 27 December streaming release. Confirm the synopsis and schedule against the platform's official title page before adding further details.",
+      "img": "https://images.unsplash.com/photo-1509005084666-3cbc75184cbb?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 27 Dec",
+      "releaseDate": "2026-12-27",
+      "platform": "iQIYI",
+      "schedule": "Streaming release reported for 27 December 2026; episode cadence not confirmed here.",
+      "territory": "Platform listing reported; Singapore availability unverified.",
+      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
+      "sourceName": "OTTASIA",
+      "verification": "secondary-source-confirmed"
+    },
+    {
+      "id": "k-on-your-ground",
+      "title": "On Your Ground",
+      "kind": "K-Drama",
+      "g": [
+        "K-Drama",
+        "Romance",
+        "Sports"
+      ],
+      "desc": "A baseball player whose career stalls meets a former lawyer turned agent who helps him return to the field. Premiere listed for 25 December 2026.",
+      "img": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 25 Dec",
+      "releaseDate": "2026-12-25",
+      "platform": "MBC / Viki (reported)",
+      "schedule": "Friday and Saturday, 21:50 KST; 10 episodes reported.",
+      "territory": "Viki availability is reported; Singapore catalogue access must be checked directly.",
+      "sourceUrl": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026",
+      "sourceName": "Soompi",
+      "verification": "secondary-source-confirmed"
+    }
+  ]
+}
