@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 1,
+  "schemaVersion": 2,
   "updatedAt": "2026-12-23",
   "note": "Editorial release tracking only. Platform listing does not establish Singapore availability or TalePixelia+ streaming rights.",
   "items": [
@@ -21,7 +21,12 @@
       "territory": "Mainland China platform listing; Singapore availability unverified.",
       "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
       "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed"
+      "verification": "secondary-source-confirmed",
+      "country": "China",
+      "originalTitle": "八尾",
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
     },
     {
       "id": "c-decade-devotion",
@@ -41,7 +46,12 @@
       "territory": "Platform listing reported; Singapore availability unverified.",
       "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
       "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed"
+      "verification": "secondary-source-confirmed",
+      "country": "China",
+      "originalTitle": null,
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
     },
     {
       "id": "c-ones-way-home",
@@ -61,7 +71,12 @@
       "territory": "Platform listing reported; Singapore availability unverified.",
       "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
       "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed"
+      "verification": "secondary-source-confirmed",
+      "country": "China",
+      "originalTitle": null,
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
     },
     {
       "id": "c-us-in-wonderland",
@@ -81,7 +96,12 @@
       "territory": "Platform listing reported; Singapore availability unverified.",
       "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
       "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed"
+      "verification": "secondary-source-confirmed",
+      "country": "China",
+      "originalTitle": null,
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
     },
     {
       "id": "c-absolute-resonance",
@@ -101,7 +121,12 @@
       "territory": "Platform listing reported; Singapore availability unverified.",
       "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
       "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed"
+      "verification": "secondary-source-confirmed",
+      "country": "China",
+      "originalTitle": null,
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
     },
     {
       "id": "k-on-your-ground",
@@ -121,7 +146,12 @@
       "territory": "Viki availability is reported; Singapore catalogue access must be checked directly.",
       "sourceUrl": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026",
       "sourceName": "Soompi",
-      "verification": "secondary-source-confirmed"
+      "verification": "secondary-source-confirmed",
+      "country": "South Korea",
+      "originalTitle": null,
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
     }
   ]
 }
