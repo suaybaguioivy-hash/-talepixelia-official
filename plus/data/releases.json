@@ -1,5 +1,5 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 3,
   "updatedAt": "2026-12-23",
   "note": "Editorial release tracking only. Platform listing does not establish Singapore availability or TalePixelia+ streaming rights.",
   "items": [
@@ -17,16 +17,18 @@
       "label": "Premiered · 23 Dec",
       "releaseDate": "2026-12-23",
       "platform": "Mango TV",
-      "schedule": "Streaming release reported for 23 December 2026; episode cadence not confirmed here.",
+      "schedule": "Mango TV listing shows 八尾 as an upcoming title for 23 December 2026; episode details not confirmed in the retrieved listing.",
       "territory": "Mainland China platform listing; Singapore availability unverified.",
-      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
-      "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed",
+      "sourceUrl": "https://www.mgtv.com/h/804907.html",
+      "sourceName": "Mango TV official listing",
+      "verification": "official-platform-listing",
       "country": "China",
       "originalTitle": "八尾",
       "episodeCount": null,
       "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
-      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [],
+      "episodes": []
     },
     {
       "id": "c-decade-devotion",
@@ -37,21 +39,42 @@
         "Romance",
         "Drama"
       ],
-      "desc": "A relationship drama listed for a 24 December streaming release. Synopsis and episode schedule should be checked against the platform listing.",
+      "desc": "In high school, Jiang Wenxu promises He Zhishu that he will love only him. Ten years later, Zhishu is seriously ill and asks Wenxu to come home, but Wenxu is distracted by someone else. When Zhishu finally leaves, Wenxu begins searching for him. A bittersweet story of devotion, betrayal and regret.",
       "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85",
       "label": "Upcoming · 24 Dec",
       "releaseDate": "2026-12-24",
       "platform": "GagaOOLala",
-      "schedule": "Streaming release reported for 24 December 2026; episode cadence not confirmed here.",
+      "schedule": "Episodes 1–2 listed; platform page gives release on 24 December 2026 at 20:00 (GMT+8).",
       "territory": "Platform listing reported; Singapore availability unverified.",
-      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
-      "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed",
-      "country": "China",
-      "originalTitle": null,
-      "episodeCount": null,
+      "sourceUrl": "https://www.gagaoolala.com/en/videos/10480/decade-of-devotion-2026",
+      "sourceName": "GagaOOLala official title page",
+      "verification": "official-platform-listing",
+      "country": "Thailand",
+      "originalTitle": "最爱你的那十年",
+      "episodeCount": 2,
       "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
-      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "countryLabel": "Thailand (Mandarin-language production)",
+      "director": "Mr. Qi / Mrs. Gong",
+      "cast": [
+        "Elvis Yeung",
+        "Wang Zeyu",
+        "Bao Lining",
+        "Gao Pin"
+      ],
+      "episodeDuration": "About 40 minutes each (listed)",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 1",
+          "status": "Coming soon at time of listing"
+        },
+        {
+          "number": 2,
+          "title": "Episode 2",
+          "status": "Coming soon at time of listing"
+        }
+      ]
     },
     {
       "id": "c-ones-way-home",
@@ -62,21 +85,40 @@
         "Drama",
         "Romance"
       ],
-      "desc": "A drama about an ex-con seeking to reconnect after release. Listed for a 24 December streaming release.",
+      "desc": "At sixteen, Lu Feng is imprisoned after accidentally killing a man while protecting his adoptive older brother, Sheng Min Ou. Ten years later, Lu Feng is released and still longs to see him. Sheng is now a respected lawyer; their reunion brings old wounds, secrets and unresolved feelings back to the surface.",
       "img": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=85",
       "label": "Upcoming · 24 Dec",
       "releaseDate": "2026-12-24",
       "platform": "GagaOOLala",
-      "schedule": "Streaming release reported for 24 December 2026; episode cadence not confirmed here.",
+      "schedule": "Episodes 1–2 listed; platform page gives release on 24 December 2026 at 18:18 (GMT+8).",
       "territory": "Platform listing reported; Singapore availability unverified.",
-      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
-      "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed",
-      "country": "China",
-      "originalTitle": null,
-      "episodeCount": null,
+      "sourceUrl": "https://www.gagaoolala.com/en/videos/10479/ones-way-home-2026",
+      "sourceName": "GagaOOLala official title page",
+      "verification": "official-platform-listing",
+      "country": "Thailand",
+      "originalTitle": "归途",
+      "episodeCount": 2,
       "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
-      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "countryLabel": "Thailand (Mandarin-language production)",
+      "director": "He Xiaomiao",
+      "cast": [
+        "Yu Haoxin",
+        "Wang Zhenghao"
+      ],
+      "episodeDuration": "About 40 minutes each (listed)",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 1",
+          "status": "Coming soon at time of listing"
+        },
+        {
+          "number": 2,
+          "title": "Episode 2",
+          "status": "Coming soon at time of listing"
+        }
+      ]
     },
     {
       "id": "c-us-in-wonderland",
@@ -87,21 +129,41 @@
         "Fantasy",
         "Mystery"
       ],
-      "desc": "A speculative fantasy series about super-powered evolvers travelling through different dimensions. Listed for a 24 December streaming release.",
+      "desc": "When Earth becomes an apocalyptic wasteland and humanity mutates into monsters, Lin Sanjiu and her companions must survive a series of deadly trials while uncovering the truth behind the catastrophe.",
       "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
       "label": "Upcoming · 24 Dec",
       "releaseDate": "2026-12-24",
       "platform": "Tencent Video",
-      "schedule": "Streaming release reported for 24 December 2026; episode cadence not confirmed here.",
+      "schedule": "Platform title page available; detailed episode cadence not confirmed in the retrieved listing.",
       "territory": "Platform listing reported; Singapore availability unverified.",
-      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
-      "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed",
+      "sourceUrl": "https://wetv.vip/en/album/qkpx9wjrpg8stmu",
+      "sourceName": "WeTV official title page",
+      "verification": "official-platform-listing",
       "country": "China",
-      "originalTitle": null,
+      "originalTitle": "",
       "episodeCount": null,
       "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
-      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [
+        "Elaine Zhong",
+        "Yin Fang",
+        "Ren Bin",
+        "Zhang Yaqin",
+        "Ao Ziyi",
+        "Cheng Xiao",
+        "Shen Yue",
+        "Louise Wong",
+        "Wang Runze",
+        "Ye Liu",
+        "Cecilia Yip",
+        "Zheng Yunlong",
+        "Pinky Zhou",
+        "Huang Xiaoming",
+        "Li Wenhan",
+        "Charles Lin",
+        "Rao Jiadi"
+      ],
+      "episodes": []
     },
     {
       "id": "c-absolute-resonance",
@@ -112,21 +174,24 @@
         "Fantasy",
         "Adventure"
       ],
-      "desc": "A Chinese series listed for a 27 December streaming release. Confirm the synopsis and schedule against the platform's official title page before adding further details.",
+      "desc": "Luolan Manor is in decline after its two masters mysteriously disappear. Its young lord Li Luo has unusual potential but struggles with his innate Blank Aspect. His childhood fiancée Jiang Qing'e is exceptionally gifted. A secret treasure grants Li Luo a new Water-Light Aspect, but at the cost of his lifespan; he must reach the Marquis Realm within five years.",
       "img": "https://images.unsplash.com/photo-1509005084666-3cbc75184cbb?auto=format&fit=crop&w=800&q=85",
       "label": "Upcoming · 27 Dec",
       "releaseDate": "2026-12-27",
       "platform": "iQIYI",
-      "schedule": "Streaming release reported for 27 December 2026; episode cadence not confirmed here.",
+      "schedule": "iQIYI lists 36 episodes; premiere listed for 27 December 2026.",
       "territory": "Platform listing reported; Singapore availability unverified.",
-      "sourceUrl": "https://ottasia.com/ott-releases-this-week?country=CN",
-      "sourceName": "OTTASIA",
-      "verification": "secondary-source-confirmed",
+      "sourceUrl": "https://www.iq.com/wiki/en_us/album/absolute-resonance-2026-1csjqxsnro5",
+      "sourceName": "iQIYI official title page",
+      "verification": "official-platform-listing",
       "country": "China",
-      "originalTitle": null,
-      "episodeCount": null,
+      "originalTitle": "绝世武神？",
+      "episodeCount": 36,
       "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
-      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "subtype": "Chinese fantasy animation",
+      "episodes": [],
+      "cast": []
     },
     {
       "id": "k-on-your-ground",
@@ -142,16 +207,23 @@
       "label": "Upcoming · 25 Dec",
       "releaseDate": "2026-12-25",
       "platform": "MBC / Viki (reported)",
-      "schedule": "Friday and Saturday, 21:50 KST; 10 episodes reported.",
+      "schedule": "Viki's verified channel description states 10 episodes; Friday/Saturday broadcast cadence reported. Premiere 25 December 2026.",
       "territory": "Viki availability is reported; Singapore catalogue access must be checked directly.",
-      "sourceUrl": "https://www.soompi.com/article/1892465wpp/11-new-k-dramas-to-check-out-in-december-2026",
-      "sourceName": "Soompi",
-      "verification": "secondary-source-confirmed",
+      "sourceUrl": "https://www.youtube.com/watch?v=j4UIYHK-F28",
+      "sourceName": "Viki Global TV official teaser and description",
+      "verification": "official-platform-listing",
       "country": "South Korea",
       "originalTitle": null,
-      "episodeCount": null,
+      "episodeCount": 10,
       "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
-      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only."
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [
+        "Gong Myoung",
+        "Han Hyo Joo",
+        "Kim Shin Rock",
+        "Sung Joon"
+      ],
+      "episodes": []
     }
   ]
 }
