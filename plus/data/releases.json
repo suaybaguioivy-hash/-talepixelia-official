@@ -12,15 +12,15 @@
         "Fantasy",
         "Romance"
       ],
-      "desc": "A fantasy romance about a spirit cat whose love turns to resentment after the God of War falls in battle. Streaming date reported by OTTASIA.",
+      "desc": "After the God of War Liu Hua falls in battle, an eight-tailed spirit cat mistakes her death for abandonment. Love turns to hatred as the spirit cat seeks the soul she believes was lost.",
       "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
-      "label": "Premiered · 23 Dec",
+      "label": "Premiere today · 23 Dec",
       "releaseDate": "2026-12-23",
       "platform": "Mango TV",
-      "schedule": "Mango TV listing shows 八尾 as an upcoming title for 23 December 2026; episode details not confirmed in the retrieved listing.",
+      "schedule": "Scheduled to begin on Mango TV at 10:00 on 23 December 2026 (China time, UTC+8; same local time in Singapore). Episode count and subsequent release cadence are not confirmed.",
       "territory": "Mainland China platform listing; Singapore availability unverified.",
       "sourceUrl": "https://www.mgtv.com/h/804907.html",
-      "sourceName": "Mango TV official listing",
+      "sourceName": "Mango TV official title listing; premiere time cross-checked against December 2026 release calendar",
       "verification": "official-platform-listing",
       "country": "China",
       "originalTitle": "八尾",
@@ -28,7 +28,8 @@
       "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
       "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
       "cast": [],
-      "episodes": []
+      "episodes": [],
+      "verificationNote": "Premiere date and 10:00 start time are supported by the December 2026 drama calendar and the title's official Mango TV listing. Episode count and Singapore catalogue access remain unverified."
     },
     {
       "id": "c-decade-devotion",
