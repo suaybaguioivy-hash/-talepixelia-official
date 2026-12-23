@@ -526,6 +526,181 @@
           "status": "Listed for premiere day"
         }
       ]
+    },
+    {
+      "id": "c-pursuit-of-jade",
+      "title": "Pursuit of Jade",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Historical",
+        "Romance",
+        "Action"
+      ],
+      "desc": "A butcher’s daughter and a disgraced noble enter a marriage of convenience. When war separates them, Fan Changyu takes up her knife on the battlefield while Xie Zheng fights to reclaim his title and protect the country and the woman he loves.",
+      "img": "https://images.unsplash.com/photo-1509005084666-3cbc75184cbb?auto=format&fit=crop&w=800&q=85",
+      "label": "Featured · 2026",
+      "releaseDate": "2026-03-06",
+      "platform": "WeTV / Netflix (territory dependent)",
+      "schedule": "40 episodes listed on WeTV. Check each service for local access and episode availability.",
+      "territory": "Netflix Singapore currently reports this title is not available in Singapore. WeTV regional access should be checked directly.",
+      "sourceUrl": "https://wetv.vip/en/album/3p20haaqwgcp5zb",
+      "sourceName": "WeTV official title page",
+      "verification": "official-platform-listing",
+      "country": "China",
+      "originalTitle": "逐玉",
+      "episodeCount": 40,
+      "singaporeAvailability": "Netflix Singapore: not currently available. WeTV Singapore availability not independently confirmed.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [
+        "Zhang Linghe",
+        "Tian Xiwei",
+        "Ren Hao",
+        "Sherry",
+        "Deng Kai",
+        "Li Qing"
+      ],
+      "episodes": []
+    },
+    {
+      "id": "c-speed-and-love",
+      "title": "Speed and Love",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Romance",
+        "Drama"
+      ],
+      "desc": "After years apart, Jiang Mu travels to Thailand to reconnect with the older brother she believes is adopted. Jin Zhao has grown into a very different young man, immersed in boxing and racing. Their story follows family, distance, ambition and the complicated bonds that shape their lives.",
+      "img": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=85",
+      "label": "Featured · 2025",
+      "releaseDate": "2025-12-12",
+      "platform": "iQIYI",
+      "schedule": "29 episodes listed on iQIYI International; check local catalogue and subtitle options.",
+      "territory": "iQIYI International title page available; Singapore playback access should be checked directly.",
+      "sourceUrl": "https://www.iq.com/album/speed-and-love-2025-2dhf2cecdvx?lang=en_us",
+      "sourceName": "iQIYI official title page",
+      "verification": "official-platform-listing",
+      "country": "China",
+      "originalTitle": "双轨",
+      "episodeCount": 29,
+      "singaporeAvailability": "iQIYI International listing found; Singapore playback availability not independently verified.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "director": "Yu Zhong Zhong",
+      "cast": [
+        "Esther Yu",
+        "He Yu",
+        "Fei Qiming",
+        "Mike Angelo",
+        "Sun Meilin",
+        "Li Ao",
+        "MAX",
+        "Casper",
+        "Guan Zijing"
+      ],
+      "episodes": []
+    },
+    {
+      "id": "c-the-early-spring",
+      "title": "The Early Spring",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Romance",
+        "Drama",
+        "Workplace"
+      ],
+      "desc": "New to Beijing, Shang Zhitao joins a leading advertising agency and clashes with her sharp-edged boss, Luan Nian. As she grows into her career, a complicated relationship develops between them, testing the balance between love, independence and ambition.",
+      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85",
+      "label": "Featured · 2026",
+      "releaseDate": "2026-08-26",
+      "platform": "YOUKU / Netflix (territory dependent)",
+      "schedule": "24 episodes. Originally premiered 26 August 2026; Netflix Singapore title page currently says it is not available in this country.",
+      "territory": "Netflix Singapore currently reports this title is not available in Singapore.",
+      "sourceUrl": "https://www.netflix.com/sg/title/83067197",
+      "sourceName": "Netflix Singapore official title page",
+      "verification": "official-platform-listing",
+      "country": "China",
+      "originalTitle": "早春晴朗",
+      "episodeCount": 24,
+      "singaporeAvailability": "Netflix Singapore: not currently available. Other regional platform access not confirmed.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [
+        "Jing Boran",
+        "Sun Qian",
+        "Liu Xiaobei",
+        "Qi Tianqing",
+        "Zhang Yezi",
+        "Ning Xin"
+      ],
+      "episodes": []
+    },
+    {
+      "id": "k-nevertheless",
+      "title": "Nevertheless,",
+      "kind": "K-Drama",
+      "g": [
+        "K-Drama",
+        "Romance",
+        "Drama"
+      ],
+      "desc": "At an art university, Yoo Na-bi—wary of love after a painful relationship—finds herself drawn to the charming but commitment-averse Park Jae-eon. Their connection explores attraction, uncertainty and the line between intimacy and commitment.",
+      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85",
+      "label": "Featured · 2021",
+      "releaseDate": "2021-06-19",
+      "platform": "Netflix / JTBC (territory dependent)",
+      "schedule": "10 episodes; originally broadcast from 19 June to 21 August 2021.",
+      "territory": "Netflix title page exists; Singapore catalogue availability should be checked in-app.",
+      "sourceUrl": "https://www.netflix.com/sg/title/81435649",
+      "sourceName": "Netflix official title page",
+      "verification": "official-platform-listing",
+      "country": "South Korea",
+      "originalTitle": "알고있지만,",
+      "episodeCount": 10,
+      "singaporeAvailability": "Netflix Singapore title page found; current playback availability should be checked in the app.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [
+        "Han So-hee",
+        "Song Kang",
+        "Chae Jong-hyeop",
+        "Lee Yul-eum",
+        "Yang Hye-ji"
+      ],
+      "episodes": []
+    },
+    {
+      "id": "k-perfect-crown",
+      "title": "Perfect Crown",
+      "kind": "K-Drama",
+      "g": [
+        "K-Drama",
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "desc": "In a modern Korea where the monarchy still exists, ambitious chaebol heiress Seong Hui-ju and lonely Grand Prince I-an enter a contract marriage. Their arrangement challenges class, status and royal expectations—and gradually becomes something more.",
+      "img": "https://images.unsplash.com/photo-1509005084666-3cbc75184cbb?auto=format&fit=crop&w=800&q=85",
+      "label": "Featured · 2026",
+      "releaseDate": "2026-04-10",
+      "platform": "Disney+",
+      "schedule": "12 episodes; Disney+ Singapore announced streaming from 10 April 2026.",
+      "territory": "Disney+ Singapore title guide confirms the Singapore streaming release.",
+      "sourceUrl": "https://www.disneyplus.com/en-sg/explore/articles/perfect-crown-cast-guide",
+      "sourceName": "Disney+ Singapore official title guide",
+      "verification": "official-platform-listing",
+      "country": "South Korea",
+      "originalTitle": "21세기 대군부인",
+      "episodeCount": 12,
+      "singaporeAvailability": "Disney+ Singapore release confirmed by official local title guide; check current subscription access.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "director": "Park Joon-hwa",
+      "cast": [
+        "IU",
+        "Byeon Woo-seok",
+        "Noh Sang-hyun",
+        "Gong Seung-yeon"
+      ],
+      "episodes": []
     }
   ]
 }
