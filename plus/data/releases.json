@@ -1,0 +1,531 @@
+{
+  "schemaVersion": 3,
+  "updatedAt": "2026-12-23",
+  "note": "Editorial release tracking only. Platform listing does not establish Singapore availability or TalePixelia+ streaming rights.",
+  "items": [
+    {
+      "id": "c-eight-tailed",
+      "title": "八尾",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "desc": "After the God of War Liu Hua falls in battle, an eight-tailed spirit cat mistakes her death for abandonment. Love turns to hatred as the spirit cat seeks the soul she believes was lost.",
+      "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
+      "label": "Premiere today · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "Mango TV",
+      "schedule": "Scheduled to begin on Mango TV at 10:00 on 23 December 2026 (China time, UTC+8; same local time in Singapore). Episode count and subsequent release cadence are not confirmed.",
+      "territory": "Mainland China platform listing; Singapore availability unverified.",
+      "sourceUrl": "https://www.mgtv.com/h/804907.html",
+      "sourceName": "Mango TV official title listing; premiere time cross-checked against December 2026 release calendar",
+      "verification": "official-platform-listing",
+      "country": "China",
+      "originalTitle": "八尾",
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [],
+      "episodes": [],
+      "verificationNote": "Premiere date and 10:00 start time are supported by the December 2026 drama calendar and the title's official Mango TV listing. Episode count and Singapore catalogue access remain unverified."
+    },
+    {
+      "id": "c-decade-devotion",
+      "title": "Decade of Devotion",
+      "kind": "Thai Drama",
+      "g": [
+        "Thai Drama",
+        "Romance",
+        "Drama"
+      ],
+      "desc": "In high school, Jiang Wenxu promises He Zhishu that he will love only him. Ten years later, Zhishu is seriously ill and asks Wenxu to come home, but Wenxu is distracted by someone else. When Zhishu finally leaves, Wenxu begins searching for him. A bittersweet story of devotion, betrayal and regret.",
+      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 24 Dec",
+      "releaseDate": "2026-12-24",
+      "platform": "GagaOOLala",
+      "schedule": "Episodes 1–2 listed; platform page gives release on 24 December 2026 at 20:00 (GMT+8).",
+      "territory": "Platform listing reported; Singapore availability unverified.",
+      "sourceUrl": "https://www.gagaoolala.com/en/videos/10480/decade-of-devotion-2026",
+      "sourceName": "GagaOOLala official title page",
+      "verification": "official-platform-listing",
+      "country": "Thailand",
+      "originalTitle": "最爱你的那十年",
+      "episodeCount": 2,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "countryLabel": "Thailand (Mandarin-language production)",
+      "director": "Mr. Qi / Mrs. Gong",
+      "cast": [
+        "Elvis Yeung",
+        "Wang Zeyu",
+        "Bao Lining",
+        "Gao Pin"
+      ],
+      "episodeDuration": "About 40 minutes each (listed)",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 1",
+          "status": "Coming soon at time of listing"
+        },
+        {
+          "number": 2,
+          "title": "Episode 2",
+          "status": "Coming soon at time of listing"
+        }
+      ],
+      "verificationNote": "Thai-produced Mandarin-language drama; not classified as a mainland Chinese drama."
+    },
+    {
+      "id": "c-ones-way-home",
+      "title": "One’s Way Home",
+      "kind": "Thai Drama",
+      "g": [
+        "Thai Drama",
+        "Romance",
+        "Drama"
+      ],
+      "desc": "At sixteen, Lu Feng is imprisoned after accidentally killing a man while protecting his adoptive older brother, Sheng Min Ou. Ten years later, Lu Feng is released and still longs to see him. Sheng is now a respected lawyer; their reunion brings old wounds, secrets and unresolved feelings back to the surface.",
+      "img": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 24 Dec",
+      "releaseDate": "2026-12-24",
+      "platform": "GagaOOLala",
+      "schedule": "Episodes 1–2 listed; platform page gives release on 24 December 2026 at 18:18 (GMT+8).",
+      "territory": "Platform listing reported; Singapore availability unverified.",
+      "sourceUrl": "https://www.gagaoolala.com/en/videos/10479/ones-way-home-2026",
+      "sourceName": "GagaOOLala official title page",
+      "verification": "official-platform-listing",
+      "country": "Thailand",
+      "originalTitle": "归途",
+      "episodeCount": 2,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "countryLabel": "Thailand (Mandarin-language production)",
+      "director": "He Xiaomiao",
+      "cast": [
+        "Yu Haoxin",
+        "Wang Zhenghao"
+      ],
+      "episodeDuration": "About 40 minutes each (listed)",
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 1",
+          "status": "Coming soon at time of listing"
+        },
+        {
+          "number": 2,
+          "title": "Episode 2",
+          "status": "Coming soon at time of listing"
+        }
+      ],
+      "verificationNote": "Thai-produced Mandarin-language drama; not classified as a mainland Chinese drama."
+    },
+    {
+      "id": "c-us-in-wonderland",
+      "title": "Us in Wonderland",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Fantasy",
+        "Mystery"
+      ],
+      "desc": "When Earth becomes an apocalyptic wasteland and humanity mutates into monsters, Lin Sanjiu and her companions must survive a series of deadly trials while uncovering the truth behind the catastrophe.",
+      "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 24 Dec",
+      "releaseDate": "2026-12-24",
+      "platform": "Tencent Video",
+      "schedule": "Platform title page available; detailed episode cadence not confirmed in the retrieved listing.",
+      "territory": "Platform listing reported; Singapore availability unverified.",
+      "sourceUrl": "https://wetv.vip/en/album/qkpx9wjrpg8stmu",
+      "sourceName": "WeTV official title page",
+      "verification": "official-platform-listing",
+      "country": "China",
+      "originalTitle": "",
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [
+        "Elaine Zhong",
+        "Yin Fang",
+        "Ren Bin",
+        "Zhang Yaqin",
+        "Ao Ziyi",
+        "Cheng Xiao",
+        "Shen Yue",
+        "Louise Wong",
+        "Wang Runze",
+        "Ye Liu",
+        "Cecilia Yip",
+        "Zheng Yunlong",
+        "Pinky Zhou",
+        "Huang Xiaoming",
+        "Li Wenhan",
+        "Charles Lin",
+        "Rao Jiadi"
+      ],
+      "episodes": []
+    },
+    {
+      "id": "c-absolute-resonance",
+      "title": "Absolute Resonance",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Fantasy",
+        "Adventure"
+      ],
+      "desc": "Luolan Manor is in decline after its two masters mysteriously disappear. Its young lord Li Luo has unusual potential but struggles with his innate Blank Aspect. His childhood fiancée Jiang Qing'e is exceptionally gifted. A secret treasure grants Li Luo a new Water-Light Aspect, but at the cost of his lifespan; he must reach the Marquis Realm within five years.",
+      "img": "https://images.unsplash.com/photo-1509005084666-3cbc75184cbb?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 27 Dec",
+      "releaseDate": "2026-12-27",
+      "platform": "iQIYI",
+      "schedule": "iQIYI lists 36 episodes; premiere listed for 27 December 2026.",
+      "territory": "Platform listing reported; Singapore availability unverified.",
+      "sourceUrl": "https://www.iq.com/wiki/en_us/album/absolute-resonance-2026-1csjqxsnro5",
+      "sourceName": "iQIYI official title page",
+      "verification": "official-platform-listing",
+      "country": "China",
+      "originalTitle": null,
+      "episodeCount": 36,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "subtype": "Chinese fantasy animation",
+      "episodes": [],
+      "cast": []
+    },
+    {
+      "id": "k-on-your-ground",
+      "title": "On Your Ground",
+      "kind": "K-Drama",
+      "g": [
+        "K-Drama",
+        "Romance",
+        "Sports"
+      ],
+      "desc": "A baseball player whose career stalls meets a former lawyer turned agent who helps him return to the field. Premiere listed for 25 December 2026.",
+      "img": "https://images.unsplash.com/photo-1492684223066-81342ee5ff30?auto=format&fit=crop&w=800&q=85",
+      "label": "Upcoming · 25 Dec",
+      "releaseDate": "2026-12-25",
+      "platform": "MBC / Viki (reported)",
+      "schedule": "Viki's verified channel description states 10 episodes; Friday/Saturday broadcast cadence reported. Premiere 25 December 2026.",
+      "territory": "Viki availability is reported; Singapore catalogue access must be checked directly.",
+      "sourceUrl": "https://www.youtube.com/watch?v=j4UIYHK-F28",
+      "sourceName": "Viki Global TV official teaser and description",
+      "verification": "official-platform-listing",
+      "country": "South Korea",
+      "originalTitle": null,
+      "episodeCount": 10,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [
+        "Gong Myoung",
+        "Han Hyo Joo",
+        "Kim Shin Rock",
+        "Sung Joon"
+      ],
+      "episodes": []
+    },
+    {
+      "id": "c-liao-zhai-ep20",
+      "title": "Liao Zhai · Episode 20",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "desc": "A modern revival of supernatural tales inspired by classic Eastern folklore, where humans, spirits and demons reflect the complicated nature of good and evil.",
+      "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
+      "label": "New episode · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "Tencent Video",
+      "schedule": "Episode 20 is listed for 23 December 2026. Release schedule may vary by territory.",
+      "territory": "China platform schedule; Singapore availability unverified.",
+      "sourceUrl": "https://www.tvmaze.com/shows/84341/liao-zhai",
+      "sourceName": "TVmaze episode schedule; cross-check against Asian drama release calendars",
+      "verification": "third-party-schedule",
+      "country": "China",
+      "originalTitle": "新聊斋",
+      "episodeCount": 40,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "episodes": [
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "status": "Scheduled today"
+        }
+      ],
+      "cast": []
+    },
+    {
+      "id": "c-guangzhou-age-ep17",
+      "title": "The Guangzhou Age · Episodes 17–18",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Drama"
+      ],
+      "desc": "A contemporary Chinese drama following lives and changing fortunes in Guangzhou.",
+      "img": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=85",
+      "label": "New episodes · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "CCTV-8 / iQIYI",
+      "schedule": "Episodes 17 and 18 are listed for 20:00 China time on 23 December 2026.",
+      "territory": "China schedule; iQIYI international access in Singapore not verified.",
+      "sourceUrl": "https://www.doramee.com/en/release/the-guangzhou-age/episode-17",
+      "sourceName": "Doramee episode schedule; title and broadcaster listing",
+      "verification": "third-party-schedule",
+      "country": "China",
+      "originalTitle": "广州风云",
+      "episodeCount": 36,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "episodes": [
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "status": "Scheduled today"
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "status": "Scheduled today"
+        }
+      ],
+      "cast": []
+    },
+    {
+      "id": "c-fire-investigator-ep17-20",
+      "title": "Fire Investigator · Episodes 17–20",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Mystery",
+        "Drama"
+      ],
+      "desc": "A Chinese investigative drama following cases that demand careful forensic and investigative work.",
+      "img": "https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=800&q=85",
+      "label": "New episodes · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "Youku",
+      "schedule": "Episodes 17–20 are listed in the Youku weekly release calendar for 23 December 2026; check local platform timing.",
+      "territory": "Platform schedule reported; Singapore availability unverified.",
+      "sourceUrl": "https://episodeeta.com/platform/youku",
+      "sourceName": "Episode ETA Youku release schedule",
+      "verification": "third-party-schedule",
+      "country": "China",
+      "originalTitle": null,
+      "episodeCount": 20,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "episodes": [
+        {
+          "number": 17,
+          "title": "Episode 17",
+          "status": "Listed today"
+        },
+        {
+          "number": 18,
+          "title": "Episode 18",
+          "status": "Listed today"
+        },
+        {
+          "number": 19,
+          "title": "Episode 19",
+          "status": "Listed today"
+        },
+        {
+          "number": 20,
+          "title": "Episode 20",
+          "status": "Listed today"
+        }
+      ],
+      "cast": []
+    },
+    {
+      "id": "k-nine-to-six-ep9",
+      "title": "Nine to Six · Episode 9",
+      "kind": "K-Drama",
+      "g": [
+        "K-Drama",
+        "Romance",
+        "Drama"
+      ],
+      "desc": "A Korean workplace romantic comedy following two people navigating professional pressures and unexpected feelings.",
+      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85",
+      "label": "New episode · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "SBS",
+      "schedule": "Episode 9 is listed for Wednesday, 23 December at 22:02 Korea time.",
+      "territory": "Korean broadcast schedule; Singapore streaming availability unverified.",
+      "sourceUrl": "https://dramalens.com/schedule",
+      "sourceName": "DramaLens K-drama schedule",
+      "verification": "third-party-schedule",
+      "country": "South Korea",
+      "originalTitle": null,
+      "episodeCount": 12,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "episodes": [
+        {
+          "number": 9,
+          "title": "Episode 9",
+          "status": "Scheduled today"
+        }
+      ],
+      "cast": []
+    },
+    {
+      "id": "k-family-register-ep108",
+      "title": "Family Register · Episode 108",
+      "kind": "K-Drama",
+      "g": [
+        "K-Drama",
+        "Family",
+        "Drama"
+      ],
+      "desc": "A long-running Korean family series with a continuing ensemble storyline.",
+      "img": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=85",
+      "label": "New episode · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "MBC",
+      "schedule": "Episode 108 is listed for 23 December 2026.",
+      "territory": "Korean broadcast schedule; Singapore streaming availability unverified.",
+      "sourceUrl": "https://www.doramee.com/en/release",
+      "sourceName": "Doramee Asian drama episode calendar",
+      "verification": "third-party-schedule",
+      "country": "South Korea",
+      "originalTitle": null,
+      "episodeCount": 120,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "episodes": [
+        {
+          "number": 108,
+          "title": "Episode 108",
+          "status": "Scheduled today"
+        }
+      ],
+      "cast": []
+    },
+    {
+      "id": "k-mission-mompossible-ep62",
+      "title": "Mission: Mompossible · Episode 62",
+      "kind": "K-Drama",
+      "g": [
+        "K-Drama",
+        "Family",
+        "Drama"
+      ],
+      "desc": "A long-running Korean family drama following the daily challenges and relationships of its characters.",
+      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85",
+      "label": "New episode · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "KBS1",
+      "schedule": "Episode 62 is listed for 21:00 Korea time on 23 December 2026.",
+      "territory": "Korean broadcast schedule; Singapore streaming availability unverified.",
+      "sourceUrl": "https://dramalens.com/schedule",
+      "sourceName": "DramaLens K-drama schedule",
+      "verification": "third-party-schedule",
+      "country": "South Korea",
+      "originalTitle": null,
+      "episodeCount": 120,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "episodes": [
+        {
+          "number": 62,
+          "title": "Episode 62",
+          "status": "Scheduled today"
+        }
+      ],
+      "cast": []
+    },
+    {
+      "id": "k-trap-called-desire-ep85",
+      "title": "A Trap Called Desire · Episode 85",
+      "kind": "K-Drama",
+      "g": [
+        "K-Drama",
+        "Romance",
+        "Drama"
+      ],
+      "desc": "A continuing Korean melodrama centred on complicated relationships and emotional choices.",
+      "img": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=85",
+      "label": "New episode · 23 Dec",
+      "releaseDate": "2026-12-23",
+      "platform": "KBS2",
+      "schedule": "Episode 85 is listed for 23 December 2026.",
+      "territory": "Korean broadcast schedule; Singapore streaming availability unverified.",
+      "sourceUrl": "https://dramalens.com/schedule",
+      "sourceName": "DramaLens K-drama schedule",
+      "verification": "third-party-schedule",
+      "country": "South Korea",
+      "originalTitle": null,
+      "episodeCount": 100,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "episodes": [
+        {
+          "number": 85,
+          "title": "Episode 85",
+          "status": "Scheduled today"
+        }
+      ],
+      "cast": []
+    },
+    {
+      "id": "c-purple-dahlia",
+      "title": "Purple Dahlia",
+      "kind": "C-Drama",
+      "g": [
+        "C-Drama",
+        "Romance",
+        "Drama"
+      ],
+      "desc": "After her marriage collapses and family schemes come to light, Xin Lihua, a glamorous middle-aged woman, becomes involved with a younger man who has secrets of his own.",
+      "img": "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=800&q=85",
+      "label": "Premiere · 24 Dec",
+      "releaseDate": "2026-12-24",
+      "platform": "Youku",
+      "schedule": "Youku's official English channel announced a 24 December premiere. Third-party episode calendars list the opening three episodes; exact regional unlock times should be checked in Youku.",
+      "territory": "Youku international availability in Singapore not verified.",
+      "sourceUrl": "https://www.youtube.com/watch?v=9kip2ROjBDY",
+      "sourceName": "Youku English verified official trailer; episode calendar cross-check",
+      "verification": "official-trailer-and-third-party-schedule",
+      "country": "China",
+      "originalTitle": "紫色大丽花",
+      "episodeCount": null,
+      "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
+      "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
+      "cast": [
+        "Alyssa Chia",
+        "Chen Jingke",
+        "Wang Likun",
+        "Vincent Wong",
+        "David Wang"
+      ],
+      "episodes": [
+        {
+          "number": 1,
+          "title": "Episode 1",
+          "status": "Listed for premiere day"
+        },
+        {
+          "number": 2,
+          "title": "Episode 2",
+          "status": "Listed for premiere day"
+        },
+        {
+          "number": 3,
+          "title": "Episode 3",
+          "status": "Listed for premiere day"
+        }
+      ]
+    }
+  ]
+}
