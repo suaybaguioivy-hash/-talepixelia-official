@@ -33,9 +33,9 @@
     {
       "id": "c-decade-devotion",
       "title": "Decade of Devotion",
-      "kind": "C-Drama",
+      "kind": "Thai Drama",
       "g": [
-        "C-Drama",
+        "Thai Drama",
         "Romance",
         "Drama"
       ],
@@ -74,16 +74,17 @@
           "title": "Episode 2",
           "status": "Coming soon at time of listing"
         }
-      ]
+      ],
+      "verificationNote": "Thai-produced Mandarin-language drama; not classified as a mainland Chinese drama."
     },
     {
       "id": "c-ones-way-home",
       "title": "One’s Way Home",
-      "kind": "C-Drama",
+      "kind": "Thai Drama",
       "g": [
-        "C-Drama",
-        "Drama",
-        "Romance"
+        "Thai Drama",
+        "Romance",
+        "Drama"
       ],
       "desc": "At sixteen, Lu Feng is imprisoned after accidentally killing a man while protecting his adoptive older brother, Sheng Min Ou. Ten years later, Lu Feng is released and still longs to see him. Sheng is now a respected lawyer; their reunion brings old wounds, secrets and unresolved feelings back to the surface.",
       "img": "https://images.unsplash.com/photo-1519608487953-e999c86e7455?auto=format&fit=crop&w=800&q=85",
@@ -118,7 +119,8 @@
           "title": "Episode 2",
           "status": "Coming soon at time of listing"
         }
-      ]
+      ],
+      "verificationNote": "Thai-produced Mandarin-language drama; not classified as a mainland Chinese drama."
     },
     {
       "id": "c-us-in-wonderland",
@@ -185,7 +187,7 @@
       "sourceName": "iQIYI official title page",
       "verification": "official-platform-listing",
       "country": "China",
-      "originalTitle": "绝世武神？",
+      "originalTitle": null,
       "episodeCount": 36,
       "singaporeAvailability": "Not verified — check the provider's Singapore catalogue.",
       "rightsStatus": "Not licensed for TalePixelia+; editorial listing only.",
